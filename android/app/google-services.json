@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "156463859886",
+    "project_id": "texrid",
+    "storage_bucket": "texrid.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156463859886:android:43f26a04656f111398c53f",
+        "android_client_info": {
+          "package_name": "com.texrid.texrid"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "156463859886-1uj7mv6fdtgjcj1k2nno4iaeail2rbqq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.texrid.texrid",
+            "certificate_hash": "6cd7eccdeb5da5ecdbc8d29092b759ba9f7a4208"
+          }
+        },
+        {
+          "client_id": "156463859886-h435m7i9hvi6mikk510q2csv2ibhtgr1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZSGDtq6t70Cbj8_bKD0tyx5X8EMX45GQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "156463859886-h435m7i9hvi6mikk510q2csv2ibhtgr1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "156463859886-b70tbffrqhjoo247hd5u8vn9glop5if5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.texrid.texrid"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156463859886:android:73ad1f4bf2379bd498c53f",
+        "android_client_info": {
+          "package_name": "com.texridadmin.texrid_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "156463859886-h435m7i9hvi6mikk510q2csv2ibhtgr1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZSGDtq6t70Cbj8_bKD0tyx5X8EMX45GQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "156463859886-h435m7i9hvi6mikk510q2csv2ibhtgr1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "156463859886-b70tbffrqhjoo247hd5u8vn9glop5if5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.texrid.texrid"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,33 @@
+class RouteConstants {
+  static String home = '/';
+  static String feeds = 'feeds';
+  static String search = 'search';
+  static String notifications = 'notifications';
+  static String profile = 'profile';
+  static String addPost = 'add-post';
+  static String login = 'login';
+  static String signup = 'signup';
+  static String termsOfUse = 'terms-of-use';
+  static String privacyPolicy = 'privacy-policy';
+  static String hashtag = 'hashtag';
+  static String postDetail = 'post-detail';
+  static String pageNotFound = 'page-not-found';
+  static String settings = 'settings';
+  static String loginActivity = 'login-activity';
+  static String blockedProfiles = 'blocked-profiles';
+  static String reportedPosts = 'reported-posts';
+  static String theme = 'theme';
+  static String account = 'account';
+  static String followers = 'followers';
+  static String followings = 'followings';
+  static String editProfile = 'edit-profile';
+  static String joinedPosts = 'joined-posts';
+  static String notificationSettings = 'notification-settings';
+  static String postChatJoinRequest = 'post-chat-join-requests';
+  static String postChatJoinRequestDetail = 'post-chat-join-request-detail';
+  static String chats = 'chats';
+  static String chatsRequests = 'chats-requests';
+  static String privateChat = 'private-chat';
+  static String postChat = 'post-chat';
+  static String groupChat = 'group-chat';
+}
